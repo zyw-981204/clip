@@ -1,0 +1,64 @@
+{
+  "password": "synthetic-clip-password-v1",
+  "masterKeyHex": "22508606e0d3cb0d69f0044aadc1fe550b55a3aefa41254aa3ea5ac9b9f96ce4",
+  "profile": {
+    "protocolVersion": 1,
+    "profileID": "11111111-1111-4111-8111-111111111111",
+    "kdfSalt": "BAQEBAQEBAQEBAQEBAQEBA==",
+    "kdfIterations": 200000,
+    "keyCheck": "AQEBAQEBAQEBAQEB7QA12RLi8x5OooQzJ3kbzYmlYgsjUrOaqVD34fbWCJDXyk2X53+aP+qfb70ku04YFyR7nAFZkYIXWaFd7BSm+XIA5L6uWDRRyGRqd9X35jEbMulb0puA7BeCW5ecaT7KwJNQG++ufgIq85dOurhoggUmQdz56w=="
+  },
+  "records": [
+    {
+      "envelope": {
+        "protocolVersion": 1,
+        "profileID": "11111111-1111-4111-8111-111111111111",
+        "itemKey": "fe05b3d1e8647dc160185f66a7d7f756728b5737abe7e6c83419447d8d278ad5",
+        "kind": "text",
+        "pinned": false,
+        "createdAt": 1700000000,
+        "contentHash": "4046c86032138bb002c0d32da26472fc3340ea5fcedf41d3ccb1e92bd0902f6c",
+        "content": "合成剪贴板 fixture / hello",
+        "sourceAppName": "Synthetic Test",
+        "truncated": false
+      },
+      "record": {
+        "profileID": "11111111-1111-4111-8111-111111111111",
+        "itemKey": "fe05b3d1e8647dc160185f66a7d7f756728b5737abe7e6c83419447d8d278ad5",
+        "revision": "1",
+        "deleted": false,
+        "kind": "text",
+        "pinned": false,
+        "createdAt": 1700000000,
+        "updatedAt": 1700000000,
+        "ciphertext": "AgICAgICAgICAgICyg9pbzNlj9hVhT4kbgVCHX9zf7MjjgTeeIme8B+7i5BTjcuhGso0ir1EXeYZIkzK6f+Q+KW8EwAzMTus5baf+tb84Hq+sf2tZvW3zNqgSOK3TQGqUJykdW0dHDPMJF8W0c23M4jQGvCMsMCqzhZgZZPkXiyjKaziy5XPio5wAh9Q72wIU9XmGUDLsYKgCWnEdUJhNU07m9WDzOyZ4+hDhHU1f5z7/9+8vUeksLUANQvzoIanSTK0AqoLZam8ThFbrJYTQerPyRlIqYqIfSF3kL5CjduBYUoNlQMOVBXYmyZVAh7pmT0VIWcqjzH8cl+cgWNjMWfaYqC6dzZRCkyYLKoEKKqpI/mFOsO28Qtr97GFkPHoXxWq23MSH/htlMPrSeCm7+5DbAkT7lLxhKK9cmjnsHnC3U828SUojjPmf7MJjTKWso/oIwygGIdOURJVnSWV6F5Hy5dbrAsZjdpBuwr8+0pRA3VAOiVoNd2u3T0s6lVLinCwiloPY5pWrVn6tzEt80SOwsDS"
+      }
+    },
+    {
+      "envelope": {
+        "protocolVersion": 1,
+        "profileID": "11111111-1111-4111-8111-111111111111",
+        "itemKey": "eba938dc14a77443cb2a91ea60e32d9bb322ef322bc20061529fc1a5b7d8a829",
+        "kind": "image",
+        "pinned": false,
+        "createdAt": 1700000000,
+        "contentHash": "6b1048f8a6d40bac0b2954c18fefa40c4ea7a96120fc2e54b7317c0e43c2bbec",
+        "imageBase64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=",
+        "mimeType": "image/png",
+        "sourceAppName": "Synthetic Test",
+        "truncated": false
+      },
+      "record": {
+        "profileID": "11111111-1111-4111-8111-111111111111",
+        "itemKey": "eba938dc14a77443cb2a91ea60e32d9bb322ef322bc20061529fc1a5b7d8a829",
+        "revision": "2",
+        "deleted": false,
+        "kind": "image",
+        "pinned": false,
+        "createdAt": 1700000000,
+        "updatedAt": 1700000000,
+        "ciphertext": "AwMDAwMDAwMDAwMD8YK02oTegEQdB9aUYXQLzYkcyF814fFRFgsSj5Iv/SmVK7MHCEeJu1UxV9dKfFW7PcLGddZSwtSP/W0N/71TVP1BBgpojJEwRLh1Ioj7eACw8SmRjdtlq0pkPZSFvpNdB/HWEuJxEoQSh6phleIrH0EFPAO+eRBDRsQt+iueDYWIqfEp7zgqwrDFHB7aCv0bo8hnm6VWVDPaei+kXkJMjw2Mf7jmdIipYKNA4iVZ6P46LhSTVKfhJKBwfNOqeaVUxBITJ62yNoLMCvBM/wp9geeqqVrkB3lUYvHbvRFVL27CEQDM49tptTk2mlwgO27L8wsa0g+zbo6WB3uuUqyf643mi0IaTYQsSVlxtz6kfJ6ri4FWjEYB2bHObk+VJl1MHtdAuyhc+AK2H3PycokfJ92fDRoGj8pg5DTmDJ/hG4ymGspFEV8iMOkjDHv8GIa92u32e9mjKjGXxD5PGVKjh/Fb/cydvTBZcb6YxlPlOJ3N09NuQHICIgi9awLk7w5ABnZRhRdbPTFgFswWNwq1F503rwzrIrIQq7Yz4YNZp8fZWj9Ts5pV5V1HUy0ArnPSWsNhnppf05pWew3xkf3sW/7K2IUbxjAPVx6m9uSgnSbP8HqCaDhFdYZOB6ORirreQwY="
+      }
+    }
+  ]
+}
